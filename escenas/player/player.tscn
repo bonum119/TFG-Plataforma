@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://d35yhwerydv38"]
 
+[ext_resource type="Script" uid="uid://semro4s1uun8" path="res://scripts/player/player.gd" id="1_nhaom"]
 [ext_resource type="Texture2D" uid="uid://u7vjyj554te8" path="res://assets/sprites/player/player.png" id="1_txhqx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oqu8y"]
 size = Vector2(16, 16)
 
-[node name="Player" type="Node2D" unique_id=726442769]
+[node name="Player" type="CharacterBody2D" unique_id=2066296202]
+script = ExtResource("1_nhaom")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1009828052]
-
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1472566068]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1472566068]
 texture = ExtResource("1_txhqx")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1757012746]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1757012746]
 shape = SubResource("RectangleShape2D_oqu8y")
