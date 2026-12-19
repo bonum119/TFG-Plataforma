@@ -76,7 +76,7 @@ tile_set = SubResource("TileSet_oqu8y")
 zoom = Vector2(1.2, 1.2)
 
 [node name="Player" parent="." unique_id=726442769 instance=ExtResource("2_tu05u")]
-position = Vector2(-411, 198)
+position = Vector2(-448, 203)
 
 [node name="Cambiar Nivel" type="Area2D" parent="." unique_id=1325029039]
 script = ExtResource("3_tu05u")
