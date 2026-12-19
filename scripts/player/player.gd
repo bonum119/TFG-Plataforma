@@ -4,7 +4,7 @@ extends CharacterBody2D
 # Movimiento horizontal
 @export var velocidad: float = 250.0
 @export var aceleracion: float = 1200.0
-@export var friccion: float = 1500.0
+@export var friccion: float = 1000.0
 
 # Salto y gravedad
 @export var fuerza_salto: float = 300.0
@@ -13,6 +13,11 @@ extends CharacterBody2D
 # Coyote Time y Jump Buffer
 @export var tiempo_coyote: float = 0.15
 @export var tiempo_buffer_salto: float = 0.15
+
+# Salto y deslizamiento por paredes
+@export var velocidad_deslizamiento: float = 50.0
+@export var fuerza_salto_pared: float = 300.0
+@export var impulso_salto_pared: float = 250.0
 
 var temporizador_coyote: float = 0.0
 var temporizador_salto: float = 0.0
@@ -70,8 +75,23 @@ func actualizar_temporizadores(delta: float) -> void:
 
 
 func saltar() -> void:
-	if temporizador_coyote > 0.0 and temporizador_salto > 0.0:
-		velocity.y = -fuerza_salto
+	# Salto desde una pared
+	if is_on_wall() and not is_on_floor() and Input.is_action_just_pressed("jump"):
+		var direccion_pared := get_wall_normal()
+
+		velocity.x = direccion_pared.x * impulso_salto_pared
+		velocity.y = -fuerza_salto_pared
 
 		temporizador_coyote = 0.0
 		temporizador_salto = 0.0
+		return
+
+	# Salto normal con Coyote Time y Jump Buffer
+	if temporizador_coyote > 0.0 and temporizador_salto > 0.0:
+		velocity.y = -fuerza_salto
+		temporizador_coyote = 0.0
+		temporizador_salto = 0.0
+
+func deslizar_pared() -> void:
+	if is_on_wall() and not is_on_floor():
+		velocity.y = minf(velocity.y, velocidad_deslizamiento)
