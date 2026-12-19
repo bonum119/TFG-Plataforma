@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwk5ee8hmxsqu"]
+
+[ext_resource type="Script" uid="uid://bhl2uunr5u8xu" path="res://bloque_timing.gd" id="1_5skmq"]
+[ext_resource type="Texture2D" uid="uid://d10shkj4p5jpa" path="res://assets/sprites/enviroment/bloques_tileset.png" id="2_ylftl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_humgy"]
+
+[node name="BloqueTiming" type="Area2D" unique_id=1142765745]
+script = ExtResource("1_5skmq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=795501562]
+position = Vector2(1.5, 1.5)
+scale = Vector2(1.14, 1.14)
+texture = ExtResource("2_ylftl")
+region_enabled = true
+region_rect = Rect2(80.000015, 0, 15.200012, 12)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1679994573]
+shape = SubResource("RectangleShape2D_humgy")
