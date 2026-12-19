@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d35yhwerydv38" path="res://escenas/player/player.tscn" id="2_k8jqw"]
 [ext_resource type="Script" uid="uid://4b0groq8lad5" path="res://scripts/Controladores/cambiar_nivel.gd" id="3_lvh10"]
 [ext_resource type="Texture2D" uid="uid://qehl1sowmbij" path="res://assets/sprites/enviroment/pinchos_tileset.png" id="4_k8jqw"]
+[ext_resource type="Texture2D" uid="uid://cp6eayly85rdm" path="res://assets/sprites/enviroment/goal_flag.png" id="4_lvh10"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkf6w"]
 texture = ExtResource("1_djlrf")
@@ -61,7 +62,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_lkf6w")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_810ll"]
-size = Vector2(32, 48)
+size = Vector2(13, 16)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lvh10"]
 texture = ExtResource("4_k8jqw")
@@ -98,13 +99,17 @@ zoom = Vector2(1.2, 1.2)
 position = Vector2(-422, 215)
 
 [node name="Cambiar Nivel" type="Area2D" parent="." unique_id=1501892827]
-position = Vector2(0, 112)
+position = Vector2(-137, -2)
 script = ExtResource("3_lvh10")
 next_level = "uid://tbq55ekfuksd"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cambiar Nivel" unique_id=449618460]
-position = Vector2(79, 44)
+position = Vector2(22.5, -6)
 shape = SubResource("RectangleShape2D_810ll")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cambiar Nivel" unique_id=869441643]
+position = Vector2(23, -6)
+texture = ExtResource("4_lvh10")
 
 [node name="Pinchos" type="TileMapLayer" parent="." unique_id=837911534]
 tile_map_data = PackedByteArray("AADl/wsAAAADAAAAAADl/woAAAADAAAAAADp/wcAAAACAAAAAADp/wgAAAACAAAAAADl/wUAAAADAAAAAADl/wQAAAADAAAAAADp/wEAAAACAAAAAADp/wIAAAACAAAAAADl//3/AAABAAAAAADm//3/AAABAAAAAADn//3/AAABAAAAAADo//3/AAABAAAAAADp//3/AAABAAAAAADq//3/AAABAAAAAADr//3/AAABAAAAAADs//3/AAABAAAAAADt//3/AAABAAAAAADu//3/AAABAAAAAAA=")
