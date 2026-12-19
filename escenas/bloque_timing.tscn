@@ -5,7 +5,7 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_humgy"]
 
-[node name="BloqueTiming" type="Area2D" unique_id=1142765745]
+[node name="BloqueVacio" type="Area2D" unique_id=1142765745]
 script = ExtResource("1_5skmq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=795501562]

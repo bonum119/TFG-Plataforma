@@ -112,11 +112,11 @@ position = Vector2(254, -88)
 scale = Vector2(1, 1.0625)
 texture = ExtResource("4_sef5o")
 
-[node name="BloqueTiming" parent="." unique_id=1142765745 instance=ExtResource("6_humgy")]
+[node name="BloqueVacio" parent="." unique_id=1142765745 instance=ExtResource("6_humgy")]
 position = Vector2(-257, 152)
 
-[node name="BloqueTiming2" parent="." unique_id=378873328 instance=ExtResource("6_humgy")]
+[node name="BloqueVacio2" parent="." unique_id=378873328 instance=ExtResource("6_humgy")]
 position = Vector2(272, 135)
 
-[node name="BloqueTiming3" parent="." unique_id=876372052 instance=ExtResource("6_humgy")]
+[node name="BloqueVacio3" parent="." unique_id=876372052 instance=ExtResource("6_humgy")]
 position = Vector2(21, 63)
