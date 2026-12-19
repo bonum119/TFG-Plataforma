@@ -78,7 +78,7 @@ fuerza_salto = 400.0
 [node name="Cambiar Nivel" type="Area2D" parent="." unique_id=1501892827]
 position = Vector2(0, 112)
 script = ExtResource("3_dpv7v")
-next_level = "uid://bsrjc0j16q6ac"
+next_level = "uid://dvfnv5dwio2xn"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cambiar Nivel" unique_id=449618460]
 position = Vector2(0, 88)
