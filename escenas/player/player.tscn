@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oqu8y"]
 size = Vector2(16, 16)
 
-[node name="Player" type="CharacterBody2D" unique_id=2066296202]
+[node name="Player" type="CharacterBody2D" unique_id=2066296202 groups=["player"]]
 script = ExtResource("1_nhaom")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1472566068]

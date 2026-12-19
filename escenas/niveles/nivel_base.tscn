@@ -84,3 +84,5 @@ tile_set = SubResource("TileSet_oqu8y")
 zoom = Vector2(1.2, 1.2)
 
 [node name="Player" parent="." unique_id=726442769 instance=ExtResource("2_810ll")]
+position = Vector2(-437, 226)
+fuerza_salto = 400.0
